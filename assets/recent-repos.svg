@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 894 276" width="100%" height="276">
+  <style>
+    .hdr { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; font-weight: 700; fill: #f8fafc; letter-spacing: 0.8px; }
+    .repo-name { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 14px; font-weight: 700; fill: #f8fafc; }
+    .meta { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; fill: #94a3b8; }
+    .date { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10.5px; fill: #64748b; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .live { animation: pulse 2s ease-in-out infinite; }
+  </style>
+  <rect x="2" y="2" width="890" height="272" rx="14" fill="#0d0e14" stroke="#26293b" stroke-width="1.5" />
+  <circle class="live" cx="24" cy="26" r="4.5" fill="#2dd4bf" />
+  <text x="37" y="30" class="hdr">RECENTLY PUSHED REPOSITORIES // AUTO-SYNCED</text>
+  <text x="872" y="30" text-anchor="end" class="date">@arpitvaishy</text>
+  
+  <g transform="translate(16, 54)">
+    <rect x="0" y="0" width="424" height="60" rx="10" fill="#131520" stroke="#ec4899" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle cx="16" cy="22" r="4" fill="#ec4899" />
+    <text x="28" y="26" class="repo-name">telecom-churn-intelligence</text>
+    <circle cx="16" cy="43" r="3.5" fill="#DA5B0B" />
+    <text x="25" y="47" class="meta">Jupyter Notebook</text>
+    <text x="165" y="47" class="meta">★ 0</text>
+    <text x="408" y="47" text-anchor="end" class="date">Updated 2026-12-11</text>
+  </g>
+  <g transform="translate(454, 54)">
+    <rect x="0" y="0" width="424" height="60" rx="10" fill="#131520" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle cx="16" cy="22" r="4" fill="#2dd4bf" />
+    <text x="28" y="26" class="repo-name">ai-engineer-journey</text>
+    <circle cx="16" cy="43" r="3.5" fill="#3572A5" />
+    <text x="25" y="47" class="meta">Python</text>
+    <text x="165" y="47" class="meta">★ 0</text>
+    <text x="408" y="47" text-anchor="end" class="date">Updated 2026-10-05</text>
+  </g>
+  <g transform="translate(16, 126)">
+    <rect x="0" y="0" width="424" height="60" rx="10" fill="#131520" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle cx="16" cy="22" r="4" fill="#a855f7" />
+    <text x="28" y="26" class="repo-name">python-practice</text>
+    <circle cx="16" cy="43" r="3.5" fill="#e34c26" />
+    <text x="25" y="47" class="meta">HTML</text>
+    <text x="165" y="47" class="meta">★ 0</text>
+    <text x="408" y="47" text-anchor="end" class="date">Updated 2025-10-25</text>
+  </g>
+  <g transform="translate(454, 126)">
+    <rect x="0" y="0" width="424" height="60" rx="10" fill="#131520" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle cx="16" cy="22" r="4" fill="#38bdf8" />
+    <text x="28" y="26" class="repo-name">WebDevPractice</text>
+    <circle cx="16" cy="43" r="3.5" fill="#e34c26" />
+    <text x="25" y="47" class="meta">HTML</text>
+    <text x="165" y="47" class="meta">★ 0</text>
+    <text x="408" y="47" text-anchor="end" class="date">Updated 2025-10-05</text>
+  </g>
+  <g transform="translate(16, 198)">
+    <rect x="0" y="0" width="424" height="60" rx="10" fill="#131520" stroke="#f472b6" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle cx="16" cy="22" r="4" fill="#f472b6" />
+    <text x="28" y="26" class="repo-name">python-projects</text>
+    <circle cx="16" cy="43" r="3.5" fill="#3572A5" />
+    <text x="25" y="47" class="meta">Python</text>
+    <text x="165" y="47" class="meta">★ 0</text>
+    <text x="408" y="47" text-anchor="end" class="date">Updated 2025-10-01</text>
+  </g>
+  <g transform="translate(454, 198)">
+    <rect x="0" y="0" width="424" height="60" rx="10" fill="#131520" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle cx="16" cy="22" r="4" fill="#2dd4bf" />
+    <text x="28" y="26" class="repo-name">campuscourier</text>
+    <circle cx="16" cy="43" r="3.5" fill="#2dd4bf" />
+    <text x="25" y="47" class="meta">Code</text>
+    <text x="165" y="47" class="meta">★ 0</text>
+    <text x="408" y="47" text-anchor="end" class="date">Updated 2025-08-27</text>
+  </g>
+</svg>

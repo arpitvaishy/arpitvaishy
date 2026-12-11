@@ -54,6 +54,7 @@
 <img src="./assets/recent-repos.svg" width="96%" alt="Recent Repositories" />
 </div>
 <!--START_SECTION:recent_repos-->
+<p align="center"><sub>Quick Jump: <a href="https://github.com/arpitvaishy/telecom-churn-intelligence">telecom-churn-intelligence</a> • <a href="https://github.com/arpitvaishy/ai-engineer-journey">ai-engineer-journey</a> • <a href="https://github.com/arpitvaishy/python-practice">python-practice</a> • <a href="https://github.com/arpitvaishy/WebDevPractice">WebDevPractice</a> • <a href="https://github.com/arpitvaishy/python-projects">python-projects</a> • <a href="https://github.com/arpitvaishy/campuscourier">campuscourier</a></sub></p>
 <!--END_SECTION:recent_repos-->
 
 <br />
