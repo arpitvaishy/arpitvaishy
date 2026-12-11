@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180" width="260" height="180">
+  <style>
+    @keyframes floatPet {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes blinkEye {
+      0%, 90%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.15); }
+    }
+    @keyframes floatHeart {
+      0%, 100% { transform: translateY(0px); opacity: 0.9; }
+      50% { transform: translateY(-8px); opacity: 1; }
+    }
+    .pet { animation: floatPet 1.8s ease-in-out infinite; }
+    .eye {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: blinkEye 3.4s infinite;
+    }
+    .heart { animation: floatHeart 2s ease-in-out infinite; }
+  </style>
+
+  
+  <g class="heart">
+    <rect x="200" y="24" width="6" height="6" fill="#ec4899" />
+    <rect x="212" y="24" width="6" height="6" fill="#ec4899" />
+    <rect x="194" y="30" width="30" height="6" fill="#ec4899" />
+    <rect x="200" y="36" width="18" height="6" fill="#ec4899" />
+    <rect x="206" y="42" width="6" height="6" fill="#ec4899" />
+
+    <rect x="38" y="34" width="6" height="18" fill="#2dd4bf" />
+    <rect x="32" y="40" width="18" height="6" fill="#2dd4bf" />
+  </g>
+
+  
+  <g class="pet">
+    <rect x="40" y="54" width="36" height="8" fill="#5c3d46" />
+    <rect x="32" y="62" width="44" height="24" fill="#ffffff" />
+    <rect x="24" y="62" width="8" height="20" fill="#5c3d46" />
+    <rect x="32" y="86" width="36" height="8" fill="#5c3d46" />
+
+    <rect x="184" y="54" width="36" height="8" fill="#5c3d46" />
+    <rect x="184" y="62" width="44" height="24" fill="#ffffff" />
+    <rect x="228" y="62" width="8" height="20" fill="#5c3d46" />
+    <rect x="192" y="86" width="36" height="8" fill="#5c3d46" />
+
+    <rect x="84" y="42" width="92" height="8" fill="#5c3d46" />
+    <rect x="76" y="50" width="8" height="52" fill="#5c3d46" />
+    <rect x="176" y="50" width="8" height="52" fill="#5c3d46" />
+    <rect x="84" y="50" width="92" height="54" fill="#ffffff" />
+
+    <rect class="eye" x="98" y="70" width="8" height="10" fill="#3b2830" />
+    <rect class="eye" x="154" y="70" width="8" height="10" fill="#3b2830" />
+    <rect x="88" y="82" width="14" height="8" fill="#f9a8d4" />
+    <rect x="158" y="82" width="14" height="8" fill="#f9a8d4" />
+
+    <rect x="120" y="78" width="20" height="6" fill="#5c3d46" />
+    <rect x="122" y="84" width="16" height="10" fill="#f472b6" />
+    <rect x="120" y="94" width="20" height="4" fill="#5c3d46" />
+
+    <rect x="92" y="104" width="76" height="36" fill="#ffffff" />
+    <rect x="84" y="104" width="8" height="32" fill="#5c3d46" />
+    <rect x="168" y="104" width="8" height="32" fill="#5c3d46" />
+    <rect x="92" y="140" width="76" height="8" fill="#5c3d46" />
+
+    <rect x="72" y="104" width="16" height="14" fill="#ffffff" />
+    <rect x="172" y="104" width="16" height="14" fill="#ffffff" />
+
+    <rect x="176" y="122" width="14" height="14" fill="#ffffff" />
+    <rect x="186" y="118" width="8" height="16" fill="#5c3d46" />
+  </g>
+</svg>
