@@ -1,15 +1,17 @@
-<!-- HEADER WAVE -->
+<!-- HERO BANNER (SELF-HOSTED ANIMATED SVG) -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e0f14,50:db2777,100:6d28d9&height=175&section=header&text=Arpit%20Vaishy&fontColor=f8fafc&fontSize=42&fontAlignY=38&desc=CS%20Student%20%E2%80%A2%20ML%2C%20Python%20Bots%20%26%20Tech%20Experiments&descAlignY=58&descSize=16" width="100%" alt="Arpit Vaishy Banner" />
+<img src="./assets/hero-banner.svg" width="100%" alt="Arpit Vaishy Banner" />
+
+<br /><br />
 
 <!-- LIVE TYPING CONSOLE -->
 <a href="https://github.com/arpitvaishy">
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=20&duration=3000&pause=1000&color=EC4899&center=true&vCenter=true&width=640&lines=Testing+Technologies+%E2%80%A2+ML+%26+FastAPI+Systems;Shipping+Python+Bots+%26+Backend+Automation;Experimenting+with+LightGBM%2C+Docker+%26+Linux" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=19&duration=3000&pause=1000&color=EC4899&center=true&vCenter=true&width=640&lines=Testing+Technologies+%E2%80%A2+ML+%26+FastAPI+Systems;Shipping+Python+Bots+%26+Backend+Automation;Experimenting+with+LightGBM%2C+Docker+%26+Linux" alt="Typing SVG" />
 </a>
 
 <br /><br />
 
-<!-- ACTION PILLS -->
+<!-- INTERACTIVE ACTION PILLS -->
 <a href="https://telcopulse-churn.onrender.com">
 <img src="https://img.shields.io/badge/LIVE_DEMO-TelcoPulse_AI-ec4899?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" />
 </a>
@@ -27,11 +29,19 @@
 
 <br />
 
+<!-- ANIMATED NEOFETCH TERMINAL CARD -->
+<div align="center">
+<img src="./assets/terminal-neofetch.svg" width="96%" alt="Neofetch Terminal" />
+</div>
+
+<br />
+
 <!-- INTERACTIVE PROJECT SHOWCASE (CLICK TO EXPAND) -->
 <h2 align="center">⚡ Interactive Project Bento</h2>
 
 <details open>
 <summary><b>📡 TelcoPulse — Telecom Churn Intelligence (ML + FastAPI + Docker)</b> — <i>click to collapse/expand</i></summary>
+
 <br />
 <div align="center">
 <a href="https://telcopulse-churn.onrender.com">
@@ -43,27 +53,29 @@
 <img src="https://img.shields.io/badge/LightGBM-0.85_ROC--AUC-2dd4bf?style=flat-square" />
 <img src="https://img.shields.io/badge/Docker-Production-2496ED?style=flat-square&logo=docker&logoColor=white" />
 </div>
+<br />
 
 flowchart LR
-    A["Kaggle Training<br/>(7,043 Telco Rows)"] --> B["LightGBM + SHAP<br/>(~0.85 ROC-AUC)"]
-    B --> C["FastAPI Backend<br/>(Dockerized)"]
-    C --> D["Dark Bento UI<br/>(Live on Render)"]
+    A["Kaggle Training (7,043 Rows)"] --> B["LightGBM + SHAP (~0.85 AUC)"]
+    B --> C["FastAPI + Docker"]
+    C --> D["Dark Bento UI on Render"]
 
 
 </details>
 
 <details>
-<summary><b>🤖 Bots, Automation & Security Labs (All 34 Repositories)</b> — <i>click to expand</i></summary>
+<summary><b>🤖 Python Bots, Automation & Campus Data (All 34 Repositories)</b> — <i>click to expand</i></summary>
+
 <br />
 <table>
 <tr>
 <td width="50%">
-<b><a href="https://github.com/arpitvaishy/AvneetBot">AvneetBot</a> & <a href="https://github.com/arpitvaishy/GroupManager">GroupManager</a></b><br />
-<sub>Python-based Telegram group management & moderation automation.</sub>
+<b><a href="https://github.com/arpitvaishy/AvneetBot">AvneetBot</a> &amp; <a href="https://github.com/arpitvaishy/GroupManager">GroupManager</a></b><br />
+<sub>Python-based Telegram group management &amp; moderation automation.</sub>
 </td>
 <td width="50%">
-<b><a href="https://github.com/arpitvaishy/inlinegamesbot">inlinegamesbot</a> & <a href="https://github.com/arpitvaishy/TBomb">TBomb</a></b><br />
-<sub>Inline Telegram game bot & CLI security/SMS testing utilities.</sub>
+<b><a href="https://github.com/arpitvaishy/inlinegamesbot">inlinegamesbot</a> &amp; <a href="https://github.com/arpitvaishy/vitap2024placements">vitap2024placements</a></b><br />
+<sub>Inline Telegram game bot &amp; VIT-AP 2020–2024 CSE placement dataset.</sub>
 </td>
 </tr>
 </table>
@@ -72,6 +84,7 @@ flowchart LR
 <img src="https://img.shields.io/badge/Browse_All_34_Repositories-%E2%86%92-6d28d9?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 </p>
+
 </details>
 
 <br />
@@ -85,7 +98,7 @@ flowchart LR
 <br />
 
 <!-- LIVE TELEMETRY -->
-<h2 align="center">📊 Live Telemetry & Contribution Snake</h2>
+<h2 align="center">📊 Live Telemetry &amp; Contribution Snake</h2>
 
 <div align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arpitvaishy&theme=tokyonight" width="82%" alt="Profile Summary" />
