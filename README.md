@@ -1,5 +1,7 @@
 <!-- HERO BANNER (SELF-HOSTED ANIMATED SVG) -->
-<div align="center" > <img width="240" src="./assets/pixel-pet.svg" alt="Pixel Pet" />
+<div align="center">
+<img width="240" src="./assets/pixel-pet.svg" alt="Pixel Pet" />
+<br />
 <img src="./assets/hero-banner.svg" width="100%" alt="Arpit Vaishy Banner" />
 
 <br /><br />
@@ -44,6 +46,15 @@
 <div align="center">
 <img src="./assets/bento-projects.svg" width="96%" alt="Project Bento Grid" />
 </div>
+
+<br />
+
+<!-- AUTO-UPDATED RECENT REPOS CARD -->
+<div align="center">
+<img src="./assets/recent-repos.svg" width="96%" alt="Recent Repositories" />
+</div>
+<!--START_SECTION:recent_repos-->
+<!--END_SECTION:recent_repos-->
 
 <br />
 
