@@ -1,5 +1,5 @@
 <!-- HERO BANNER (SELF-HOSTED ANIMATED SVG) -->
-<div align="center">
+<div align="center" > <img width="240" src="./assets/pixel-pet.svg" alt="Pixel Pet" />
 <img src="./assets/hero-banner.svg" width="100%" alt="Arpit Vaishy Banner" />
 
 <br /><br />
